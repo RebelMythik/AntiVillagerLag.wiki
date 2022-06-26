@@ -1,11 +1,11 @@
-Welcome to the AntiVillagerLag wiki!
+# Welcome to the AntiVillagerLag wiki!
 
 
-##Commands
+## Commands
 
-avlreload
+`avlreload`
 
-##Permissions
+## Permissions
 
-avl.reload
+`avl.reload`
 
