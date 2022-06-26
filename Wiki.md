@@ -1,6 +1,3 @@
-# Welcome to the AntiVillagerLag wiki!
-
-
 ## Commands
 
 `avlreload`
