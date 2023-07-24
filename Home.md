@@ -7,12 +7,15 @@
   avl.disable:
     description: Allows disabling AVL for users or worlds
     default: false
+
   avl.reload:
     description: Allows user to reload the config
     default: op
+
   avl.restockcooldown.bypass:
     description: Allows the player to bypass the restock on renaming villagers
     default: false
+
   avl.renamecooldown.bypass:
     description: Allows the player to bypass the cooldown on renaming villagers
     default: false
