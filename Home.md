@@ -4,31 +4,31 @@
 
 ## Permissions
 
-  avl.disable:
+  `avl.disable`:
     description: Allows disabling AVL for users or worlds
     default: false
 
-  avl.reload:
+  `avl.reload`:
     description: Allows user to reload the config
     default: op
 
-  avl.restockcooldown.bypass:
+  `avl.restockcooldown.bypass`:
     description: Allows the player to bypass the restock on renaming villagers
     default: false
 
-  avl.renamecooldown.bypass:
+  `avl.renamecooldown.bypass`:
     description: Allows the player to bypass the cooldown on renaming villagers
     default: false
 
-  avl.togglecooldown.bypass:
+  `avl.togglecooldown.bypass`:
     description: Allows the player to bypass the cooldown on toggling villager ai
     default: false
 
-  avl.message.nextrestock:
+  `avl.message.nextrestock`:
     description: Tells the player when the villager is restocking next
     default: true
 
-  avl.optimize:
+  `avl.optimize`:
     description: Lets you disable villagers is a radius
     default: op
 
